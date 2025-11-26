@@ -1,0 +1,27 @@
+.tododetail-root {
+  border-radius: 8px;
+  padding: 12px;
+  margin: 12px 0;
+  background: rgba(255,255,255,0.02);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.04);
+}
+
+.tododetail-title {
+  margin: 0 0 8px 0;
+  font-size: 1.05rem;
+}
+
+.tododetail-body {
+  display: grid;
+  grid-template-columns: 1fr 140px;
+  gap: 0.5rem 1rem;
+  align-items: start;
+}
+
+.tododetail-body > div { text-align: left }
+
+@media (max-width: 720px) {
+  .tododetail-body {
+    grid-template-columns: 1fr;
+  }
+}
