@@ -1,10 +1,10 @@
-import "./Todos.css";
+import "./Form.css";
 import React from "react";
 import { useSelector, useDispatch } from "react-redux";
-import { deleteUser } from "../features/todo/todoSlice";
+import { deleteUser } from "../features/todo/formSlice";
 import { useNavigate } from "react-router-dom";
 
-export const Todos = () => {
+export const Form = () => {
   const users = useSelector((state) => state.user?.users || []);
   const dispatch = useDispatch();
   const navigate = useNavigate();

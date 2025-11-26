@@ -1,7 +1,7 @@
 import React from "react";
-import "./TodoDetail.css";
+import "./FormDetail.css";
 
-export const TodoDetail = ({ todo }) => {
+export const FormDetail = ({ todo }) => {
   if (!todo) {
     return <div className="tododetail-root">No user selected</div>;
   }
@@ -51,4 +51,4 @@ export const TodoDetail = ({ todo }) => {
   );
 };
 
-export default TodoDetail;
+export default FormDetail;

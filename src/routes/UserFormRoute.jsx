@@ -1,5 +1,5 @@
 import React from "react";
-import { AddTodo } from "../components/AddTodo";
+import { AddForm } from "../components/AddForm";
 import { useParams, useNavigate } from "react-router-dom";
 import { useSelector } from "react-redux";
 
@@ -13,7 +13,7 @@ export const UserFormRoute = () => {
   return (
     <div style={{ padding: 12 }}>
       <h2>{id ? "Edit User" : "Add User"}</h2>
-      <AddTodo
+      <AddForm
         editData={editData}
         clearEdit={() => navigate("/")}
         onDone={() => navigate("/")}

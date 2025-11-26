@@ -1,4 +1,4 @@
-/* Improved styles for User Form (AddTodo) */
+/* Improved styles for User Form (AddForm) */
 
 .user-form {
   max-width: 960px;
@@ -28,7 +28,8 @@
 .user-form input[type="date"],
 .user-form select,
 .user-form textarea {
-  width: 100%;
+  width: 90%;
+  height: 10%;
   padding: 0.6rem 0.75rem;
   border: 1px solid rgba(150,150,150,0.15);
   border-radius: 6px;
@@ -77,6 +78,12 @@
   border-radius: 6px;
   border: 1px solid rgba(0,0,0,0.06);
 }
+
+.d-flex{
+  display: flex;
+  gap: 15px;
+}
+
 
 /* Grid layout for larger screens */
 @media (min-width: 720px) {

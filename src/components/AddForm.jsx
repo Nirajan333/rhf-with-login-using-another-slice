@@ -1,10 +1,10 @@
-import "./AddTodo.css";
+import "./AddForm.css";
 import React, { useEffect, useState } from "react";
 import { useDispatch } from "react-redux";
 import { useForm } from "react-hook-form";
 import { yupResolver } from "@hookform/resolvers/yup";
 import * as yup from "yup";
-import { addUser, updateUser } from "../features/todo/todoSlice";
+import { addUser, updateUser } from "../features/todo/formSlice";
 
 const schema = yup.object().shape({
   name: yup.string().required("Full name is required"),
@@ -26,7 +26,7 @@ const schema = yup.object().shape({
   about: yup.string(),
 });
 
-export const AddTodo = ({ editData, clearEdit, onDone }) => {
+export const AddForm = ({ editData, clearEdit, onDone }) => {
   const dispatch = useDispatch();
   const [photoPreview, setPhotoPreview] = useState("");
 
@@ -110,19 +110,27 @@ export const AddTodo = ({ editData, clearEdit, onDone }) => {
       >
         <div>
           <label>Full Name</label>
-          <input {...register("name")} />
+          <input
+            placeholder="Ener Full Name"
+            type="text"
+            {...register("name")}
+          />
           <div className="err">{errors.name?.message}</div>
         </div>
 
         <div>
           <label>Username</label>
-          <input {...register("username")} />
+          <input
+            placeholder="Enter Username"
+            type="text"
+            {...register("username")}
+          />
           <div className="err">{errors.username?.message}</div>
         </div>
 
         <div>
           <label>Age</label>
-          <input type="number" {...register("age")} />
+          <input placeholder="Your Age" type="number" {...register("age")} />
           <div className="err">{errors.age?.message}</div>
         </div>
 
@@ -153,7 +161,7 @@ export const AddTodo = ({ editData, clearEdit, onDone }) => {
 
         <div>
           <label>Gender</label>
-          <div>
+          <div className="d-flex">
             <label>
               <input type="radio" value="Male" {...register("gender")} /> Male
             </label>
@@ -170,7 +178,7 @@ export const AddTodo = ({ editData, clearEdit, onDone }) => {
 
         <div>
           <label>Skills</label>
-          <div>
+          <div className="d-flex">
             <label>
               <input
                 type="checkbox"
