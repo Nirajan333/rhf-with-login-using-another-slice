@@ -1,7 +1,7 @@
 import "./Form.css";
 import React from "react";
 import { useSelector, useDispatch } from "react-redux";
-import { deleteUser } from "../features/todo/formSlice";
+import { deleteUser } from "../features/form/formSlice";
 import { useNavigate } from "react-router-dom";
 
 export const Form = () => {

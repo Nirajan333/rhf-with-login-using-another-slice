@@ -4,7 +4,7 @@ import { useDispatch } from "react-redux";
 import { useForm } from "react-hook-form";
 import { yupResolver } from "@hookform/resolvers/yup";
 import * as yup from "yup";
-import { addUser, updateUser } from "../features/todo/formSlice";
+import { addUser, updateUser } from "../features/form/formSlice";
 
 const schema = yup.object().shape({
   name: yup.string().required("Full name is required"),

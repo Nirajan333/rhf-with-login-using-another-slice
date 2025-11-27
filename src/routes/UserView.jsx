@@ -12,7 +12,7 @@ export const UserView = () => {
   return (
     <div style={{ padding: 12 }}>
       <h2>View User</h2>
-      <FormDetail todo={user} />
+      <FormDetail form={user} />
     </div>
   );
 };

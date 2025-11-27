@@ -1,4 +1,4 @@
-.tododetail-root {
+.formdetail-root {
   border-radius: 8px;
   padding: 12px;
   margin: 12px 0;
@@ -6,22 +6,22 @@
   box-shadow: 0 6px 16px rgba(0,0,0,0.04);
 }
 
-.tododetail-title {
+.formdetail-title {
   margin: 0 0 8px 0;
   font-size: 1.05rem;
 }
 
-.tododetail-body {
+.formdetail-body {
   display: grid;
   grid-template-columns: 1fr 140px;
   gap: 0.5rem 1rem;
   align-items: start;
 }
 
-.tododetail-body > div { text-align: left }
+.formdetail-body > div { text-align: left }
 
 @media (max-width: 720px) {
-  .tododetail-body {
+  .formdetail-body {
     grid-template-columns: 1fr;
   }
 }

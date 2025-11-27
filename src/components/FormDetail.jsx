@@ -1,46 +1,46 @@
 import React from "react";
 import "./FormDetail.css";
 
-export const FormDetail = ({ todo }) => {
-  if (!todo) {
-    return <div className="tododetail-root">No user selected</div>;
+export const FormDetail = ({ form }) => {
+  if (!form) {
+    return <div className="formdetail-root">No user selected</div>;
   }
 
   return (
-    <div className="tododetail-root user-detail">
-      <h3 className="tododetail-title">User Details</h3>
-      <div className="tododetail-body">
+    <div className="formdetail-root user-detail">
+      <h3 className="formdetail-title">User Details</h3>
+      <div className="formdetail-body">
         <div>
-          <strong>Name:</strong> {todo.name}
+          <strong>Name:</strong> {form.name}
         </div>
         <div>
-          <strong>Username:</strong> {todo.username}
+          <strong>Username:</strong> {form.username}
         </div>
         <div>
-          <strong>Email:</strong> {todo.email}
+          <strong>Email:</strong> {form.email}
         </div>
         <div>
-          <strong>Age:</strong> {todo.age}
+          <strong>Age:</strong> {form.age}
         </div>
         <div>
-          <strong>Country:</strong> {todo.country}
+          <strong>Country:</strong> {form.country}
         </div>
         <div>
-          <strong>Gender:</strong> {todo.gender}
+          <strong>Gender:</strong> {form.gender}
         </div>
         <div>
-          <strong>Skills:</strong> {(todo.skills || []).join(", ")}
+          <strong>Skills:</strong> {(form.skills || []).join(", ")}
         </div>
         <div>
-          <strong>DOB:</strong> {todo.dob}
+          <strong>DOB:</strong> {form.dob}
         </div>
         <div>
-          <strong>About:</strong> {todo.about}
+          <strong>About:</strong> {form.about}
         </div>
-        {todo.photo && (
+        {form.photo && (
           <div>
             <img
-              src={todo.photo}
+              src={form.photo}
               alt="photo"
               style={{ width: 120, height: 120, objectFit: "cover" }}
             />
